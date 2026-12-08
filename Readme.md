@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Hand_Written_Digit_Prediction_Classification_Analysis/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="From pixels to statistical decisions. — conceptual three-stage walkthrough"></p>
+
+### The problem
+
+Machine learning requires numerical representations of raw inputs. Images and tabular predictors require different output definitions and validation metrics.
+
+### The solution
+
+The MNIST notebook flattens normalized pixel arrays for multinomial logistic regression. Two separate notebooks apply linear regression to historical housing and salary data, illustrating continuous-target estimation.
+
+### Understand the implementation
+
+| Component | Technical explanation |
+|---|---|
+| **Classification** | MNIST normalized grayscale inputs, L-BFGS logistic regression. |
+| **Regression** | Multiple linear regression and simple OLS-style regression. |
+| **Evaluation** | Test accuracy for digits; MAE, MSE and MAPE for regression. |
+| **Next** | Regularization, residual diagnostics and leakage-safe preprocessing. Historical Boston housing data has representativeness and ethical concerns. |
+
+<p align="center"><a href="Hand_Written_Digit_Prediction_Classification_Analysis.ipynb"><img alt="Digit notebook" src="https://img.shields.io/badge/Digit%20notebook-0f766e?style=for-the-badge"></a> <a href="Multiple_Linear_Regression.ipynb"><img alt="Regression notebook" src="https://img.shields.io/badge/Regression%20notebook-315ca8?style=for-the-badge"></a></p>
+
+*Pixel glyph and regression curve are conceptual, not notebook outputs.*
+
+---
+
 ## Technical case study
 
 <p align="center"><img src="docs/technical-experiment-map.svg" width="100%" alt="Statistical Learning Laboratory: technical experiment map"></p>
