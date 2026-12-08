@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Hand_Written_Digit_Prediction_Classification_Analysis/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Technical case study
+
+<p align="center"><img src="docs/technical-experiment-map.svg" width="100%" alt="Statistical Learning Laboratory: technical experiment map"></p>
+
+Three complementary notebook experiments demonstrate supervised learning from high-dimensional image features to continuous-target regression. The digit notebook uses a classical multinomial logistic regression baseline rather than a CNN.
+
+[Implementation evidence](#implementation-evidence) · [Validation roadmap](#validation-roadmap) · [Browse notebooks](#project-navigation)
+
+### Implementation evidence
+
+| Competency | Notebook evidence |
+|---|---|
+| **Image representation** | Normalize pixel intensities by 255, flatten images, fit a multinomial logistic regression classifier. |
+| **Numerical optimization** | L-BFGS solver with a maximum of 100 iterations; use held-out test predictions and accuracy. |
+| **Regression** | Multiple linear regression for the historical Boston housing dataset; simple OLS-style linear regression for salary vs experience. |
+| **Model evaluation** | Train/test split (70/30) and MAE, MSE, MAPE for regression notebooks. |
+
+### Validation roadmap
+
+No new scores have been measured. The Boston housing dataset has well-known ethical and representativeness concerns; use it only as a historical teaching example, not a housing decision tool. Suggested extensions: standardized features, regularization, residual diagnostics, confidence intervals, calibration, confusion matrices and leakage-safe evaluation.
+
+### Technical competencies and keywords
+
+Supervised Machine Learning, Multinomial Logistic Regression, MNIST, Image Classification, Numerical Optimization, L-BFGS, Ordinary Least Squares, Multiple Linear Regression, Statistical Learning, Feature Normalization, MAE, MSE, MAPE, scikit-learn, TensorFlow, NumPy, pandas.
+
+---
+
 ## Project navigation
 
 Classification · Multiple linear regression · OLS.
